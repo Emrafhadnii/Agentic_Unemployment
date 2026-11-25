@@ -65,6 +65,16 @@ See ``.env.example`` for all options. Key variables:
 - ``OUTBOUND_PROXY``    SOCKS5 proxy URL for blocked services
 - ``GITHUB_USERNAME`` / ``GITHUB_TOKEN``  For GitHub enrichment
 - ``LLM_API_KEY``       LLM API key
+- ``LLM_BASE_URL``      LLM provider base URL (e.g. OpenRouter: ``https://openrouter.ai/api/v1/``)
+- ``LLM_MODEL``         LLM model name
+- ``LLM_TIMEOUT``       Request timeout in seconds
+
+To use a different provider, set ``LLM_BASE_URL`` and ``LLM_MODEL``. For
+example::
+
+    LLM_BASE_URL="https://openrouter.ai/api/v1/"
+    LLM_MODEL="anthropic/claude-3.5-sonnet"
+    LLM_API_KEY="your-openrouter-key"
 
 Source selection
 ----------------
