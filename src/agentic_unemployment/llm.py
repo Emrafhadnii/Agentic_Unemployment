@@ -86,7 +86,7 @@ class LLMClient:
             settings.llm_base_url,
             model or settings.llm_model,
             settings.llm_timeout,
-            settings.http_proxy,
+            settings.http_proxy or settings.outbound_proxy,
             settings.llm_extra,
             min_interval=settings.llm_min_interval,
         )
